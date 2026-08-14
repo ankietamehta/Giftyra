@@ -16,4 +16,12 @@ export default defineConfig({
             },
         },
     },
+    preview: {
+        // The preview server inherits `server.proxy` unless it is given its
+        // own. Left inherited, `npm run preview` would forward /api to the
+        // Express server and hide the baked JSON — that is, it would preview
+        // something other than what Vercel will serve. Empty means "serve the
+        // files in dist/", which is what production does.
+        proxy: {},
+    },
 });

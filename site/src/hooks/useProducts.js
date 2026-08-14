@@ -1,5 +1,7 @@
 import {useCallback, useEffect, useState} from 'react';
 
+import {API} from '../config/api';
+
 /**
  * Loads the catalogue from the local API server (server/, port 3001).
  *
@@ -26,7 +28,7 @@ export function useProducts() {
         setError(null);
 
         try {
-            const res = await fetch('/api/products');
+            const res = await fetch(API.products);
             if (!res.ok) {
                 throw new Error(`API ${res.status}: ${(await res.text()).slice(0, 200)}`);
             }
@@ -40,7 +42,9 @@ export function useProducts() {
             // tells the shop owner nothing. Say what is actually wrong.
             const message =
                 err instanceof TypeError
-                    ? "Couldn't reach the API server on http://localhost:3001."
+                    ? import.meta.env.PROD
+                        ? "Couldn't load the catalogue. Try a refresh."
+                        : "Couldn't reach the API server on http://localhost:3001."
                     : err.message || String(err);
 
             console.error('[Giftyra] catalogue fetch failed:', err);

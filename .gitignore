@@ -25,6 +25,8 @@ node_modules
 /site/dist
 /site/dist-ssr
 .vite
+# Baked from server/seed/products.json by site/scripts/build-api.mjs
+/site/public/api
 
 # ── Airtable extension — not part of this repo ────────
 /frontend

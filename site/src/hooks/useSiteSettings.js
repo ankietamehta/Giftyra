@@ -1,5 +1,7 @@
 import {useEffect, useState} from 'react';
 
+import {API} from '../config/api';
+
 /**
  * Loads the site-level imagery from the local API (GET /api/site-settings).
  *
@@ -23,7 +25,7 @@ export function useSiteSettings() {
 
         (async () => {
             try {
-                const res = await fetch('/api/site-settings');
+                const res = await fetch(API.siteSettings);
                 if (!res.ok) throw new Error(`API ${res.status}`);
 
                 const data = await res.json();
