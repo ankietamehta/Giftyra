@@ -1,0 +1,319 @@
+[
+    {
+        "id": "giftyra-black-crochet-crop-top",
+        "position": 0,
+        "name": "Black Crochet Crop Top",
+        "description": "Handcrafted with love, this black crochet crop top adds an effortless, chic touch to any outfit.",
+        "price": 339,
+        "compare_at_price": 484,
+        "discount_percent": 30,
+        "category": "Crochet",
+        "maker": null,
+        "rating": 5,
+        "stock": 2,
+        "stock_status": "Low",
+        "featured": true,
+        "background_image": "/backgrounds/black-crochet-crop-top.png",
+        "images": [
+            "/products/black-crochet-crop-top-1.png",
+            "/products/black-crochet-crop-top-2.png"
+        ]
+    },
+    {
+        "id": "giftyra-crochet-lily-penguin-combo",
+        "position": 1,
+        "name": "Crochet Lily + Penguin [ Combo ]",
+        "description": "A delightful crochet duo pairing a graceful lily with an adorable penguin — the perfect gift-ready combo.",
+        "price": 419,
+        "compare_at_price": 551,
+        "discount_percent": 24,
+        "category": "Crochet",
+        "maker": null,
+        "rating": 4,
+        "stock": 8,
+        "stock_status": "In stock",
+        "featured": false,
+        "background_image": null,
+        "images": [
+            "/products/crochet-lily-penguin-combo-1.jpg",
+            "/products/crochet-lily-penguin-combo-2.jpg"
+        ]
+    },
+    {
+        "id": "giftyra-dhoni-ipl-jersey-with-bat-ball",
+        "position": 2,
+        "name": "Dhoni IPL Jersey with bat & ball",
+        "description": "A crochet tribute to cricket legends, this Dhoni IPL jersey set with bat & ball is every fan's dream collectible.",
+        "price": 239,
+        "compare_at_price": 398,
+        "discount_percent": 40,
+        "category": "Crochet",
+        "maker": null,
+        "rating": 5,
+        "stock": 8,
+        "stock_status": "In stock",
+        "featured": true,
+        "background_image": null,
+        "images": [
+            "/products/dhoni-ipl-jersey-with-bat-ball-1.jpg",
+            "/products/dhoni-ipl-jersey-with-bat-ball-2.jpg"
+        ]
+    },
+    {
+        "id": "giftyra-lily-crochet-flower",
+        "position": 3,
+        "name": "Lily Crochet Flower",
+        "description": "An everlasting crochet lily that brings timeless elegance and never needs watering.",
+        "price": 259,
+        "compare_at_price": 336,
+        "discount_percent": 23,
+        "category": "Crochet",
+        "maker": null,
+        "rating": 5,
+        "stock": 6,
+        "stock_status": "In stock",
+        "featured": false,
+        "background_image": null,
+        "images": [
+            "/products/lily-crochet-flower-1.jpg",
+            "/products/lily-crochet-flower-2.jpg"
+        ]
+    },
+    {
+        "id": "giftyra-rose-sunflower-pot-crochet",
+        "position": 4,
+        "name": "Rose & Sunflower Pot Crochet",
+        "description": "A forever-blooming crochet pot of roses and sunflowers to brighten any corner of your home.",
+        "price": 389,
+        "compare_at_price": 474,
+        "discount_percent": 18,
+        "category": "Crochet",
+        "maker": null,
+        "rating": 5,
+        "stock": 7,
+        "stock_status": "In stock",
+        "featured": false,
+        "background_image": null,
+        "images": [
+            "/products/rose-sunflower-pot-crochet-1.jpg",
+            "/products/rose-sunflower-pot-crochet-2.jpg"
+        ]
+    },
+    {
+        "id": "giftyra-guardian-bells-3",
+        "position": 5,
+        "name": "Guardian bells [3]",
+        "description": "Ring in good luck and protection with this set of three charming guardian bells.",
+        "price": 189,
+        "compare_at_price": 222,
+        "discount_percent": 15,
+        "category": "Keychains",
+        "maker": null,
+        "rating": 4,
+        "stock": 8,
+        "stock_status": "In stock",
+        "featured": false,
+        "background_image": null,
+        "images": [
+            "/products/guardian-bells-3-1.jpg",
+            "/products/guardian-bells-3-2.jpg"
+        ]
+    },
+    {
+        "id": "giftyra-phone-charms-3-flower-charms",
+        "position": 6,
+        "name": "Phone charms - 3 flower charms",
+        "description": "Add a blossom of personality to your phone with this trio of dainty handmade flower charms.",
+        "price": 89,
+        "compare_at_price": 117,
+        "discount_percent": 24,
+        "category": "Keychains",
+        "maker": null,
+        "rating": 5,
+        "stock": 10,
+        "stock_status": "In stock",
+        "featured": false,
+        "background_image": null,
+        "images": [
+            "/products/phone-charms-3-flower-charms-1.jpg",
+            "/products/phone-charms-3-flower-charms-2.jpg"
+        ]
+    },
+    {
+        "id": "giftyra-sunflower-keychain-pipecleaner",
+        "position": 7,
+        "name": "Sunflower Keychain [ Pipecleaner ]",
+        "description": "Carry a little sunshine everywhere with this cheerful handmade pipecleaner sunflower keychain.",
+        "price": 69,
+        "compare_at_price": 99,
+        "discount_percent": 30,
+        "category": "Keychains",
+        "maker": null,
+        "rating": 4,
+        "stock": 9,
+        "stock_status": "In stock",
+        "featured": true,
+        "background_image": null,
+        "images": [
+            "/products/sunflower-keychain-pipecleaner-1.jpg"
+        ]
+    },
+    {
+        "id": "giftyra-bow-pipecleaner-keychain",
+        "position": 8,
+        "name": "Bow Pipecleaner keychain",
+        "description": "Cute little pipecleaner bow keychain",
+        "price": null,
+        "compare_at_price": null,
+        "discount_percent": null,
+        "category": "Keychains",
+        "maker": null,
+        "rating": 5,
+        "stock": null,
+        "stock_status": "Low",
+        "featured": false,
+        "background_image": null,
+        "images": [
+            "/products/bow-pipecleaner-keychain-1.jpg",
+            "/products/bow-pipecleaner-keychain-2.jpg"
+        ]
+    },
+    {
+        "id": "giftyra-clips-combo-sunflower-bow-clips",
+        "position": 9,
+        "name": "Clips combo - Sunflower + bow clips",
+        "description": "Style it up with this playful combo of sunflower and bow clips — cute, versatile, and irresistibly charming.",
+        "price": 69,
+        "compare_at_price": 84,
+        "discount_percent": 18,
+        "category": "Hampers",
+        "maker": null,
+        "rating": 4,
+        "stock": 10,
+        "stock_status": "In stock",
+        "featured": false,
+        "background_image": null,
+        "images": [
+            "/products/clips-combo-sunflower-bow-clips-1.jpg"
+        ]
+    },
+    {
+        "id": "giftyra-lip-gloss-lipstick-combo",
+        "position": 10,
+        "name": "Lip gloss + Lipstick combo",
+        "description": "Glam up in seconds with this lip gloss and lipstick combo, your everyday essential for a flawless pout.",
+        "price": 159,
+        "compare_at_price": 318,
+        "discount_percent": 50,
+        "category": "Hampers",
+        "maker": null,
+        "rating": 5,
+        "stock": null,
+        "stock_status": "Low",
+        "featured": false,
+        "background_image": null,
+        "images": [
+            "/products/lip-gloss-lipstick-combo-1.jpg",
+            "/products/lip-gloss-lipstick-combo-2.jpg"
+        ]
+    },
+    {
+        "id": "giftyra-rakhi-combo-crochet",
+        "position": 11,
+        "name": "Rakhi combo Crochet",
+        "description": "Celebrate the bond of love with this handcrafted crochet rakhi combo — a heartfelt festive touch.",
+        "price": 99,
+        "compare_at_price": 124,
+        "discount_percent": 20,
+        "category": "Hampers",
+        "maker": null,
+        "rating": 5,
+        "stock": 10,
+        "stock_status": "In stock",
+        "featured": true,
+        "background_image": null,
+        "images": [
+            "/products/rakhi-combo-crochet-1.jpg",
+            "/products/rakhi-combo-crochet-2.jpg"
+        ]
+    },
+    {
+        "id": "giftyra-lipgloss-clutcher-combo",
+        "position": 12,
+        "name": "Lipgloss + clutcher combo",
+        "description": "Best color combo of lipgloss and clutcher",
+        "price": 59,
+        "compare_at_price": 59,
+        "discount_percent": 0,
+        "category": "Hampers",
+        "maker": null,
+        "rating": 5,
+        "stock": 2,
+        "stock_status": "Low",
+        "featured": false,
+        "background_image": null,
+        "images": [
+            "/products/lipgloss-clutcher-combo-1.jpg",
+            "/products/lipgloss-clutcher-combo-2.jpg"
+        ]
+    },
+    {
+        "id": "giftyra-clip-made-with-thread-and-shells",
+        "position": 13,
+        "name": "Clip - made with thread and shells",
+        "description": "A beach-inspired hair clip woven with thread and shells for a boho, one-of-a-kind look.",
+        "price": 229,
+        "compare_at_price": 327,
+        "discount_percent": 30,
+        "category": "Accessories",
+        "maker": null,
+        "rating": 5,
+        "stock": 3,
+        "stock_status": "Low",
+        "featured": false,
+        "background_image": null,
+        "images": [
+            "/products/clip-made-with-thread-and-shells-1.jpg"
+        ]
+    },
+    {
+        "id": "giftyra-rose-bookmarks-2",
+        "position": 14,
+        "name": "Rose Bookmarks - 2",
+        "description": "Turn every page beautifully with these charming rose bookmarks — a delicate treat for book lovers.",
+        "price": 49,
+        "compare_at_price": 61,
+        "discount_percent": 20,
+        "category": "Accessories",
+        "maker": null,
+        "rating": 5,
+        "stock": 10,
+        "stock_status": "In stock",
+        "featured": false,
+        "background_image": null,
+        "images": [
+            "/products/rose-bookmarks-2-1.jpg",
+            "/products/rose-bookmarks-2-2.png"
+        ]
+    },
+    {
+        "id": "giftyra-white-scrunchie-earing-clutcher",
+        "position": 15,
+        "name": "White [ scrunchie + earing + clutcher ]",
+        "description": null,
+        "price": 69,
+        "compare_at_price": 90,
+        "discount_percent": 0,
+        "category": "Accessories",
+        "maker": null,
+        "rating": 5,
+        "stock": 12,
+        "stock_status": "In stock",
+        "featured": false,
+        "background_image": null,
+        "images": [
+            "/products/white-scrunchie-earing-clutcher-1.jpg",
+            "/products/white-scrunchie-earing-clutcher-2.jpg"
+        ]
+    }
+]

@@ -1,0 +1,19 @@
+{
+    "name": "giftyra-server",
+    "private": true,
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Local API for the Giftyra shop — serves the catalogue out of SQLite.",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "seed": "node seed.js",
+        "import:csv": "node import-csv.js"
+    },
+    "dependencies": {
+        "better-sqlite3": "^12.2.0",
+        "csv-parse": "^7.0.2",
+        "dotenv": "^17.2.0",
+        "express": "^5.1.0"
+    }
+}

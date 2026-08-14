@@ -1,0 +1,44 @@
+# ── Dependencies ──────────────────────────────────────
+node_modules
+/node_modules
+/site/node_modules
+/server/node_modules
+
+# ── Secrets ───────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+# .env.example is committed on purpose
+
+# ── Airtable export (signed URLs + full base contents) ─
+/server/seed/airtable-export.csv
+*.csv
+
+# ── Local database (rebuild with npm run seed) ────────
+/server/data
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Build output ──────────────────────────────────────
+/build
+/site/dist
+/site/dist-ssr
+.vite
+
+# ── Airtable extension — not part of this repo ────────
+/frontend
+/block.json
+/.block
+/.airtableblocksrc.json
+/eslint.config.mjs
+/tailwind.config.js
+/package.json
+/package-lock.json
+
+# ── Editor / AI tool local state ──────────────────────
+/.claude
+/.cursor
+/.windsurf
+.DS_Store
+*.local

@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --gy-cream: #fdf0f3;
+        --gy-magenta: #e91e8c;
+        --gy-maroon: #3b0f1a;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-cream text-maroon font-sans antialiased;
+        overflow-x: hidden;
+    }
+
+    /* The custom thread cursor replaces the native one.
+     *
+     * `!important` is required, not belt-and-braces: Tailwind's `cursor-pointer`
+     * and `cursor-not-allowed` utilities are class selectors, so they outrank a
+     * bare `*` rule and would leave the native arrow showing on exactly the
+     * elements you interact with most.
+     *
+     * The conditions are written as a guard rather than as a blanket rule plus
+     * a restore. Restoring with `* { cursor: auto !important }` would have to
+     * be equally important to win, and would then clobber every legitimate
+     * `cursor-pointer` / `cursor-not-allowed` on the site for those users.
+     * Gating the hide instead means that outside these conditions the rule
+     * simply does not exist and normal cursor styling is untouched.
+     *
+     * The four conditions mirror ThreadCursor's own gate exactly, so the
+     * native cursor is only ever hidden when the needle is actually drawn:
+     *   min-width 1024px     → the component's `window.innerWidth < 1024` check
+     *   hover + pointer:fine → touch devices ("ontouchstart" in window)
+     *   no-preference        → prefers-reduced-motion
+     */
+    @media (min-width: 1024px) and (hover: hover) and (pointer: fine) and
+        (prefers-reduced-motion: no-preference) {
+        *,
+        *::before,
+        *::after {
+            cursor: none !important;
+        }
+    }
+
+    ::selection {
+        background: rgba(233, 30, 140, 0.2);
+        color: var(--gy-maroon);
+    }
+}
+
+@layer components {
+    /* Pill button shared shape */
+    .gy-pill {
+        @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3
+               text-sm font-semibold transition-colors duration-200 whitespace-nowrap;
+    }
+
+    .gy-pill-primary {
+        @apply gy-pill bg-magenta text-white shadow-soft hover:bg-magenta-deep;
+    }
+
+    .gy-pill-outline {
+        @apply gy-pill border border-magenta/35 bg-white/70 text-maroon
+               hover:border-magenta hover:bg-white;
+    }
+
+    /* Every panel on the site — product tiles, the profile header, the
+       favourites and empty states.
+     *
+     * 70% white rather than a solid fill, because the page now sits on a
+     * full-bleed backdrop (see App.jsx): an opaque card would punch a white
+     * hole through it. At this alpha the wash still reads through the card
+     * while body text keeps roughly 13:1 against it — well clear of AA — and
+     * `backdrop-blur-sm` settles whatever is behind so the text never sits on
+     * a busy edge. Product photos are opaque and unaffected.
+     *
+     * Modals and the cart drawer deliberately do NOT use this: they float
+     * above a scrim and want a solid surface. */
+    .gy-card {
+        @apply rounded-2xl bg-white/70 shadow-soft backdrop-blur-sm;
+    }
+}
+
+/* Masonry columns for the favourites grid — avoids items being split
+   across column boundaries. */
+.gy-masonry > * {
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+/* Respect users who prefer less motion: kill the ambient loops, and stop the
+   page gliding when something asks it to scroll. The framer-motion decoration
+   (garland, trinkets, blobs) gates itself in JS via usePrefersReducedMotion —
+   it never gets an animation to switch off here. */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .animate-float,
+    .animate-sway {
+        animation: none !important;
+    }
+}
+
+/* Thin, themed scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #fdf0f3;
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(233, 30, 140, 0.3);
+    border-radius: 999px;
+    border: 3px solid #fdf0f3;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(233, 30, 140, 0.55);
+}
